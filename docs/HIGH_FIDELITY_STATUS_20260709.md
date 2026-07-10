@@ -116,3 +116,23 @@ This is the best current high-fidelity paper-figure reproduction, but it should 
 - Fig.21/Fig.22 labeled behavior: close under documented paper-plot measurement bandwidth.
 - Mean switching frequency: close to paper sampling frequency.
 - Raw dq transient ripple: still larger than the visually filtered paper figure.
+
+## 2026-07-10 Raw-Sample Recheck
+
+After a stricter review, the raw-sample current gap is confirmed to be large:
+
+- Fig.21 d-axis raw value: paper `-0.76 A`, current `-5.1468 A`.
+- Fig.22 q-axis raw value: paper `0.58 A`, current `5.0144 A`.
+
+Additional raw-focused sweeps were added:
+
+```text
+diagnostics/run_raw_current_gap_sweep.m
+diagnostics/run_raw_formula_interpretation_sweep.m
+docs/RAW_CURRENT_GAP_ANALYSIS_20260710.md
+```
+
+Best raw tuning reduced the current peaks only to about `4.4 A`, still far
+from the paper labels, and it worsened other paper-figure / full-case metrics.
+Therefore the current repository should be described as paper-figure /
+measurement-bandwidth aligned, not raw-current fully matched.

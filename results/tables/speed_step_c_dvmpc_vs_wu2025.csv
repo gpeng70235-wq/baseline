@@ -1,0 +1,7 @@
+metric,c_dvmpc,wu2025,wu_minus_c_dvmpc
+current_rmse_A,4.79790848898,2.9252124611,-1.87269602788
+phase_current_thd_percent,NaN,NaN,NaN
+torque_ripple_peak_to_peak_Nm,4.6258029963,4.02652573486,-0.599277261445
+average_leg_switching_frequency_Hz,13665.8354115,8520.36575229,-5145.46965919
+mean_total_eval_count,54,11,-43
+mean_controller_time_s,0.000273286069652,0.00013561840796,-0.000137667661692

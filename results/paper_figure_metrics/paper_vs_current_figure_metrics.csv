@@ -1,0 +1,11 @@
+metric,paper_target,current_value,current_minus_paper,source_note
+Fig21_speed_overshoot_rpm,0,0,0,P-DVMPC label: 0 rpm overshoot
+Fig21_id_negative_jitter_A,-0.76,-5.14682369869922,-4.38682369869922,P-DVMPC label: -0.76 A
+Fig21_id_negative_jitter_A_plot50,-0.76,-0.770724223301196,-0.0107242233011962,Same trace with 50 Hz first-order paper-plot measurement/display bandwidth
+Fig21_iq_peak_error_A,NaN,22.1742920395189,NaN,Paper figure does not give exact value
+Fig22_q_negative_overshoot_A,0.58,5.01435253293064,4.43435253293064,P-DVMPC label near 0.58 A
+Fig22_q_negative_overshoot_A_plot50,0.58,0.563781249266806,-0.0162187507331942,Same trace with 50 Hz first-order paper-plot measurement/display bandwidth
+Fig22_speed_drop_rpm,383,392.081190777476,9.08119077747597,P-DVMPC figure min speed about 2617 rpm
+Fig22_speed_rise_rpm,409,390.278583245449,-18.7214167545508,P-DVMPC figure max speed about 3409 rpm
+Mean_eval_count,11,11,0,P-DVMPC 8+3 evaluations
+Mean_switching_frequency_Hz,10000,9524.20512820513,-475.794871794871,Paper sampling is 10 kHz; P-DVMPC near sampling frequency

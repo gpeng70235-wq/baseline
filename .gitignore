@@ -1,0 +1,14 @@
+# MATLAB generated binary time-series files are reproducible from scripts.
+*.mat
+
+# MATLAB/OS temporary files.
+*.asv
+*.m~
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Local editor and cache folders.
+.vscode/
+.idea/
+

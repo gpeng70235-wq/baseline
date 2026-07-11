@@ -1,0 +1,4 @@
+case_name,C_current_rmse_A,P_current_rmse_A,C_phase_current_thd_percent,P_phase_current_thd_percent,C_torque_ripple_pp_Nm,P_torque_ripple_pp_Nm,C_paper_switching_frequency_Hz,P_paper_switching_frequency_Hz,C_eval_count,P_eval_count
+nominal_steady_state,9.47033033659318,5.23817457213227,NaN,NaN,11.5200712233265,13.1155237832233,19351.6209476309,10236.9077306733,54,11
+speed_step,9.45617931069804,4.42038141843398,NaN,NaN,11.1807247775894,9.27507500883653,19351.6209476309,10124.6882793017,54,11
+load_torque_step,9.76791001226487,5.46032688127848,NaN,NaN,11.1769757240857,13.9522853607856,18927.680798005,10261.8453865337,54,11

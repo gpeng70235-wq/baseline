@@ -1,0 +1,5 @@
+profile,torque_constant_mode,torque_constant_Nm_per_A,Vdc,speed_kp,speed_ki,lambda,Ts_control,test_speed_rpm,measurement_cutoff_Hz,step_time_s,end_time_s,speed_cutoff_Hz,id_cutoff_Hz,iq_cutoff_Hz,window_offset_s,window_length_s
+simulation_Fig10,electromagnetic,0.36,260,0.85,12,0.5,0.0001,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+experiment_Figs21_22,rated_table,0.563380281690141,380,0.55,10,0.5,0.0001,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+experiment_Fig23,rated_table,0.563380281690141,100,0.55,10,0.5,0.0001,1000,125,0.5,1,NaN,NaN,NaN,NaN,NaN
+experiment_Figs17_19_TableIII,rated_table,0.563380281690141,270,0.55,10,0.5,0.0001,3000,NaN,NaN,NaN,300,20,50,0.03,0.1

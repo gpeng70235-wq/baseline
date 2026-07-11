@@ -1,0 +1,10 @@
+group,required_metric_count,passed_metric_count,pass,failed_metrics
+paper_core,1,1,1,
+fig10,3,3,1,
+fig21,2,2,1,
+fig22,3,3,1,
+fig21_fig22,2,2,1,
+tableIII,27,27,1,
+fig23,5,5,1,
+numerical_integrity,3,3,1,
+OVERALL,46,46,1,

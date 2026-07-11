@@ -1,0 +1,2 @@
+controller,test_speed_rpm,paper_transient_time_ms,current_response_time_95_ms,current_rise_time_10_90_ms,current_settling_time_5pct_ms,current_settling_time_2pct_ms,peak_iq_A,overshoot_A,steady_mean_iq_A,steady_iq_pp_A,mean_eval_count,plant_sample_time_s
+c_dvmpc,1000,5,1.5400000000001,0.989999999999935,NaN,NaN,10.7391296382591,0.739129638259117,9.35274232365008,2.17874418540127,54,1e-05

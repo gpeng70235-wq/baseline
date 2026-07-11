@@ -1,0 +1,2 @@
+controller,test_speed_rpm,paper_transient_time_ms,current_response_time_95_ms,current_rise_time_10_90_ms,current_settling_time_5pct_ms,current_settling_time_2pct_ms,peak_iq_A,overshoot_A,steady_mean_iq_A,steady_iq_pp_A,mean_eval_count,plant_sample_time_s
+wu2025,1000,3.7,1.65999999999999,0.669999999999948,NaN,NaN,11.7511916924407,1.75119169244075,9.57614710907968,3.25382416489197,11,1e-05

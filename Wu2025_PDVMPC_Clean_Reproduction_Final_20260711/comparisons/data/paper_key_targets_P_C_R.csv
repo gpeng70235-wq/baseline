@@ -1,0 +1,4 @@
+algorithm,fig10_thd_percent,fig23_transient_ms,cost_evaluations,source
+C-DVMPC,2.75,5,54,Wu 2025 paper
+R-DVMPC,2.74,3.9,24,Wu 2025 paper
+P-DVMPC,2.48,3.7,11,Wu 2025 paper
